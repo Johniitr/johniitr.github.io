@@ -1,0 +1,6 @@
+{{- /* Links written in Markdown. Links to a DOI (doi.org) open in a new tab, so readers keep the post open
+       while they look up a paper; screen readers hear "(opens in a new tab)". All other links are unchanged. */ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $newTab := in (slice "doi.org" "www.doi.org" "dx.doi.org") $u.Host -}}
+<a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $newTab }} target="_blank" rel="noopener"{{ end }}>{{ .Text }}{{ if $newTab }}<span class="vh" data-pagefind-ignore> (opens in a new tab)</span>{{ end }}</a>
+{{- /**/ -}}
