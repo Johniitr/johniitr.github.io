@@ -289,6 +289,7 @@ a.tag:hover,button.tag:hover{border-color:var(--accent);color:var(--accent)}
 .prose img{border-radius:10px}
 .prose figure{margin:2em 0}
 .prose figure img{margin:0 auto}
+.prose figure > a{display:block;cursor:zoom-in}  /* a figure wrapped in a link opens at full size */
 .prose figcaption,.prose .caption{font-size:14.5px;line-height:1.55;color:var(--muted);margin-top:10px}
 .prose figcaption{color:var(--muted)!important}  /* overrides colours typed inside old posts, which fail in dark mode */
 .prose figcaption span{font-size:12.5px!important;color:var(--muted)!important}

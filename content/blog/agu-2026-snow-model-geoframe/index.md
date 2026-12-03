@@ -47,6 +47,15 @@ The component runs in two configurations. *Fidelity* reproduces every option of 
 verification only. *Recommended* updates five parameterisations, among them the thermal conductivity of snow
 and the penetration of shortwave radiation into the pack.
 
+## Snow, water and ice in one run
+
+The new component also simulates the liquid water and the ice in the ground, by solving Richards' equation for freezing soil. At the permafrost borehole NTGS1, near Inuvik in Arctic Canada, the simulated active layer is 0.5 to 0.7 m thick. During freeze-back in autumn 2021 the soil between 0.1 and 0.4 m depth stays at 0 °C for two to seven weeks: the zero curtain.
+
+<figure>
+  <a href="water-state.png" target="_blank" rel="noopener"><img src="water-state.png" alt="Four panels of model output at NTGS1, September 2020 to September 2022: snow water equivalent, liquid water in the snowpack, ice in the ground with the 0 °C isotherm, and the water of each soil cell."><span class="vh" data-pagefind-ignore> (opens the full-size figure in a new tab)</span></a>
+  <figcaption>Snow, water and ice in one run at NTGS1, September 2020 to September 2022: (a) snow water equivalent, (b) liquid water in the snowpack, (c) ice in the ground with the 0 °C isotherm, (d) soil water. Model output (recommended configuration, ERA5 forcing). Site data: S. Gruber and the Government of the Northwest Territories, Canada. Figure © 2026 John Mohd Wani.</figcaption>
+</figure>
+
 ## Verification and evaluation
 
 Set as GEOtop, the component reproduces GEOtop 3.0 at two permafrost boreholes in Arctic Canada: between 0.1
