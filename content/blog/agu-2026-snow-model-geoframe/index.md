@@ -76,12 +76,17 @@ balance and the two compared directly.
 
 ## Material
 
+- Slides of the talk: [osf.io/b3yhj](https://osf.io/b3yhj/files/4fe83) (CC BY 4.0)
 - Prototype: [waterjade-srl/WHETGEO-1D, branch geo2geo](https://github.com/waterjade-srl/WHETGEO-1D/tree/geo2geo)
 - GEOframe components: [github.com/geoframecomponents](https://github.com/geoframecomponents)
 - Riccardo Rigon's post on [AboutHydrology](https://abouthydrology.blogspot.com/2026/12/a-new-snowpermafrost-integrated-mode.html)
 
 *R. Rigon, M. Tavonatti, J. M. Wani, S. Tasin, L. Bonaldo, G. Roati and M. Dall'Amico, "A Physically Based
 Multilayer Snow Model for GEOframe Modelling System", AGU 2026, C41A-03, San Francisco, 10 December 2026.*
+
+## Acknowledgements
+
+Borehole data: Stephan Gruber and the Government of the Northwest Territories, Canada. Station data: the regional network of Friuli Venezia Giulia. Reanalyses: ERA5 (Copernicus Climate Change Service) and JRA-3Q (Japan Meteorological Agency). The model is built on GEOtop, by Stefano Endrizzi, and on WHETGEO-1D, by Niccolò Tubini. Funding: the “SPACE IT UP” project, ASI contract no. 2024-5-E.0, CUP master no. I53D24000060005, SAP fund no. 000040104905, and the project *Aggiornamento e sviluppo avanzato del sistema modellistico GEOframe e implementazione del sistema sul territorio del Distretto del Fiume Po*.
 
 ## References
 
