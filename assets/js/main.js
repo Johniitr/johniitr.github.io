@@ -81,4 +81,13 @@
       scope.querySelectorAll("[data-group]").forEach((g) => { g.hidden = !g.querySelector("[data-k]:not([hidden])"); });
     });
   });
+
+  /* links to other websites open in a new tab, so visitors keep this page open; screen readers are told.
+     Links within the site, e-mail links and links that already choose (the full-size figure) are left alone. */
+  d.querySelectorAll('a[href^="http"]').forEach((a) => {
+    if (a.host === location.host || a.target) return;
+    a.target = "_blank";
+    a.relList.add("noopener");
+    a.insertAdjacentHTML("beforeend", '<span class="vh"> (opens in a new tab)</span>');
+  });
 })();
