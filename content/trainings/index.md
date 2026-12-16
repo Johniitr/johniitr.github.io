@@ -13,9 +13,9 @@ upcoming_note: "New workshops and courses will be announced here. Stay tuned!"
 #       `date` is still needed, to sort the entries and to decide what is upcoming.
 entries:
   - title: "Snow–Permafrost Interactions Winter School"
-    date: "2027-02-15" # placeholder until the exact dates are fixed (the page shows `when` instead)
-    when: "Mid-February 2027"
-    location: "University of Trento, Italy, co-hosted by Eurac Research, Bolzano"
+    date: "2027-02-15"
+    date_end: "2027-02-19"
+    location: "University of Trento (Polo di Mesiano), Italy, with Eurac Research, Bolzano"
     role: "Organizer"
     details: "*Processes, Measurements, and 1D Thermo-Hydrologic Modelling.* A one-week school for early-career scientists: four teaching days and an optional field day in the Alps. Supported by the European Geosciences Union (EGU)."
     links:

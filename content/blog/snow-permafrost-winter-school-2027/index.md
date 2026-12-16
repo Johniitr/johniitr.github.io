@@ -1,6 +1,6 @@
 ---
 title: "Snow–Permafrost Interactions: A Winter School in February 2027"
-summary: "A one-week winter school on snow–permafrost interactions at the University of Trento, co-hosted by Eurac Research and supported by the EGU. Mid-February 2027."
+summary: "A one-week winter school on snow–permafrost interactions in Trento, 15–19 February 2027, organised by the University of Trento and Eurac Research, supported by the EGU."
 authors:
   - admin
 tags:
@@ -13,6 +13,7 @@ tags:
 categories:
   - Teaching
 date: 2026-11-13
+lastmod: 2026-12-16 # programme, lecturers and how to apply added
 
 # Cover (featured.jpg): designed banner. The caption links the EGU logo shown in it to egu.eu, as EGU asks.
 image:
@@ -21,40 +22,88 @@ image:
   focal_point: "Center" # a banner: crop evenly for cards and link previews, never zoom in
 ---
 
-We are delighted to announce the **Snow–Permafrost Interactions Winter School: Processes, Measurements, and
-1D Thermo-Hydrologic Modelling**, hosted by the [University of Trento](https://www.unitn.it/en) and co-hosted
-by [Eurac Research](https://www.eurac.edu/en) in Bolzano, with the support of the
-[European Geosciences Union (EGU)](https://www.egu.eu/).
-
-The school will take place in Trento in **mid-February 2027**. Over one week, early-career scientists will
-gain a rigorous, quantitative understanding of how the snowpack controls ground temperatures and permafrost,
-from field observations to physically based 1D models of coupled heat and water flow in frozen ground.
+We are delighted to announce the **Snow–Permafrost Interactions Winter School 2027: Processes, Measurements,
+and 1D Thermo-Hydrologic Modelling**, organised by C3A (Centro Agricoltura Alimenti Ambiente) of the
+[University of Trento](https://www.unitn.it/en) and [Eurac Research](https://www.eurac.edu/en), with the
+support of the [European Geosciences Union (EGU)](https://www.egu.eu/).
 
 > [!NOTE] At a glance
-> - **When:** one week in mid-February 2027 (exact dates to follow)
-> - **Where:** University of Trento, Trento, Italy
-> - **Hosts:** University of Trento, with Eurac Research (Bolzano) as co-host
-> - **Format:** four full teaching days, plus an optional field day in the Alps
-> - **For:** early-career scientists, such as PhD students and postdocs
-> - **Supported by:** the European Geosciences Union (EGU)
+> - **When:** 15–19 February 2027, 09:00–17:30 CET
+> - **Where:** Polo di Mesiano, Via Mesiano 77, Trento (room to be confirmed). The optional field day is at the
+>   Mazia/Matsch long-term monitoring site in South Tyrol.
+> - **Who:** PhD students, postdocs and early-stage professionals working on snow, permafrost, hydrology or
+>   related fields; up to 30 participants
+> - **Format:** in person and in English: four days of lectures and hands-on sessions, plus the optional field
+>   day. Bring your own laptop; basic Python or R is helpful.
+> - **Fee:** to be announced; it includes lunches and coffee breaks during the teaching days. Thanks to the
+>   EGU, a limited number of fee waivers are available for early-career scientists.
+> - **Applications:** registration opens soon and stays open for at least one month; say in the form whether
+>   you would like a fee waiver ([how to apply](#how-to-apply))
+>
+> The number of places is provisional.
 
----
+## About the school
 
-## Who should apply
+Snow cover is the main control on ground temperatures in most permafrost regions, yet it remains one of the
+largest sources of uncertainty in permafrost projections. The school follows a complete
+measure–model–evaluate workflow: from snow and ground observations, to physically based 1D simulations of
+coupled heat and water transport in snow-covered, freezing ground, to their evaluation against field data
+from Alpine and Arctic sites.
 
-PhD students, postdocs and other early-career scientists working on snow, permafrost, hydrology, soil physics
-or mountain hazards. Whether you collect field data and want to model it, or build models and want to
-understand the data behind them, the school is designed for you.
+<figure class="narrow">
+  <img src="workflow-sketch.png" alt="Sketch of the school's workflow: a column of snow, active layer and permafrost with a string of sensors (measure), driven by radiation, turbulent heat and precipitation and solved for coupled heat and water (model), and summer and winter ground-temperature profiles from the model compared with the sensors (evaluate).">
+  <figcaption>Measure, model, evaluate: the workflow of the school. Sketch © 2026 John Mohd Wani.</figcaption>
+</figure>
 
----
+By the end of the week, each participant will have:
 
-## Dates and applications
+- understood how the snowpack controls the ground thermal regime and the evolution of permafrost
+- worked with real snow and ground-temperature data, including quality control
+- set up, run and tested a 1D simulation with the open-source models
+  [GEOtop](https://github.com/geotopmodel/geotop) and [WHETGEO-1D](https://github.com/geoframecomponents/WHETGEO-1D)
+- evaluated model results against analytical benchmarks and field observations
+- presented their own research at a poster session
 
-The exact dates, the programme and the application form will be announced here soon. If you would like to
-hear when applications open, or have questions in the meantime, please
-[get in touch](mailto:johnmohd.wani@unitn.it).
+All teaching materials will be made available under open licences.
 
----
+## Preliminary programme
+
+- **Mon 15 Feb · Snow processes and measurement:** snow physics, Alpine and Arctic snowpacks, measuring snow,
+  in-situ sensing; hands-on with real field data.
+- **Tue 16 Feb · Permafrost and frozen ground:** the ground thermal regime, thermodynamics of freezing and
+  thawing, analytical benchmarks (hands-on), machine learning for the mountain cryosphere. Public lecture on
+  emerging hazards in the high mountains, 11:30–12:30, open to all and streamed online.
+- **Wed 17 Feb · 1D modelling:** GEOtop and WHETGEO-1D; hands-on: building and running simulations, spin-up
+  and sensitivity experiments.
+- **Thu 18 Feb · Evaluation and fieldwork:** verification and diagnostics, snow data assimilation and remote
+  sensing, best practices and safety in fieldwork, SWE reconstruction (demonstration), Alpine vs Arctic case
+  studies (hands-on), participant poster session.
+- **Fri 19 Feb · Optional field day** at the Mazia/Matsch site (Eurac Research), weather permitting.
+
+## Lecturers
+
+- Kelly E. Gleason, Portland State University
+- Stephan Gruber (online), Carleton University
+- Manuela Girotto, UC Berkeley
+- Jan Beutel and Dominik Amschwand, University of Innsbruck
+- Riccardo Rigon, Giuseppe Formetta and John Mohd Wani, University of Trento
+- Giacomo Bertoldi, Valentina Premier and Chiara Crippa, Eurac Research
+- Federico Di Paolo, WaterJade
+- Emanuele Cordano, Rendena100
+
+**Scientific committee:** John Mohd Wani, Riccardo Rigon, Giuseppe Formetta, Stephan Gruber, Kelly E. Gleason,
+Giacomo Bertoldi, Valentina Premier, Jan Beutel, Dominik Amschwand, Federico Di Paolo.
+
+**Organising committee:** John Mohd Wani, Riccardo Rigon, Giuseppe Formetta, Giacomo Bertoldi, Valentina Premier,
+Maria Grazia Zanoni.
+
+## How to apply
+
+Upload a CV, a letter of motivation, a short description of your research and a provisional poster title
+through the registration form, and say in the form whether you would like a fee waiver. Registration opens
+soon and stays open for at least one month; the form, the
+deadline and the fees will be posted here. In the meantime, please
+[get in touch](mailto:johnmohd.wani@unitn.it) with any questions.
 
 ## Supported by the EGU
 
@@ -67,5 +116,3 @@ We are grateful to the European Geosciences Union for supporting this school.
   </a>
   <figcaption>Logo: European Geosciences Union, <a href="https://creativecommons.org/licenses/by-nd/4.0/">CC BY-ND 4.0</a>.</figcaption>
 </figure>
-
-Save the date: mid-February 2027.
