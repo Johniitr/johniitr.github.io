@@ -34,7 +34,9 @@ support of the [European Geosciences Union (EGU)](https://www.egu.eu/).
 > - **Who:** PhD students, postdocs and early-stage professionals working on snow, permafrost, hydrology or
 >   related fields; up to 30 participants
 > - **Format:** in person and in English: four days of lectures and hands-on sessions, plus the optional field
->   day. Bring your own laptop; basic Python or R is helpful.
+>   day. Bring your own laptop.
+> - **Prerequisites:** basic knowledge of snow and permafrost processes is an asset, as is basic programming
+>   experience in Python or R.
 > - **Fee:** to be announced; it includes lunches and coffee breaks during the teaching days. Thanks to the
 >   EGU, a limited number of fee waivers are available for early-career scientists.
 > - **Applications:** registration opens soon and stays open for at least one month; say in the form whether
@@ -79,6 +81,13 @@ All teaching materials will be made available under open licences.
   sensing, best practices and safety in fieldwork, SWE reconstruction (demonstration), Alpine vs Arctic case
   studies (hands-on), participant poster session.
 - **Fri 19 Feb · Optional field day** at the Mazia/Matsch site (Eurac Research), weather permitting.
+
+## Field day
+
+The optional field day at the Mazia/Matsch site takes place outdoors in high-mountain winter conditions.
+Participants need suitable winter gear: warm, waterproof layered clothing, insulated winter boots with good
+grip, gloves, a hat, sunglasses and sun cream. Further practical information will be sent to selected
+participants.
 
 ## Lecturers
 
