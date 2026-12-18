@@ -13,7 +13,7 @@ tags:
 categories:
   - Teaching
 date: 2026-11-13
-lastmod: 2026-12-16 # programme, lecturers and how to apply added
+lastmod: 2026-12-18 # fee, deadlines and the official event page added
 
 # Cover (featured.jpg): designed banner. The caption links the EGU logo shown in it to egu.eu, as EGU asks.
 image:
@@ -37,10 +37,13 @@ support of the [European Geosciences Union (EGU)](https://www.egu.eu/).
 >   day. Bring your own laptop.
 > - **Prerequisites:** basic knowledge of snow and permafrost processes is an asset, as is basic programming
 >   experience in Python or R.
-> - **Fee:** to be announced; it includes lunches and coffee breaks during the teaching days. Thanks to the
->   EGU, a limited number of fee waivers are available for early-career scientists.
-> - **Applications:** registration opens soon and stays open for at least one month; say in the form whether
->   you would like a fee waiver ([how to apply](#how-to-apply))
+> - **Fee:** €150 for early-career scientists and €200 for senior researchers, including lunches and coffee
+>   breaks during the teaching days. Thanks to the EGU, a limited number of fee waivers are available for
+>   early-career scientists.
+> - **Applications:** by 20 January 2027, through a registration form that opens soon; applicants will be
+>   notified by 27 January 2027. Say in the form whether you would like a fee waiver
+>   ([how to apply](#how-to-apply)).
+> - **Official page:** [eventi.unitn.it](https://eventi.unitn.it/it/snow-permafrost-interactions-winter-school-2027)
 >
 > The number of places is provisional.
 
@@ -109,10 +112,16 @@ Maria Grazia Zanoni.
 ## How to apply
 
 Upload a CV, a letter of motivation, a short description of your research and a provisional poster title
-through the registration form, and say in the form whether you would like a fee waiver. Registration opens
-soon and stays open for at least one month; the form, the
-deadline and the fees will be posted here. In the meantime, please
-[get in touch](mailto:johnmohd.wani@unitn.it) with any questions.
+through the registration form by **20 January 2027**, and say in the form whether you would like a fee
+waiver. Applicants will be notified by 27 January 2027. If you need a visa, please apply early: your
+application will be reviewed as soon as it arrives.
+
+The registration form will be linked here and on the official event page as soon as it opens. In the
+meantime, please [get in touch](mailto:johnmohd.wani@unitn.it) with any questions.
+
+<div class="buttons">
+{{< button url="https://eventi.unitn.it/it/snow-permafrost-interactions-winter-school-2027" >}}Official event page{{< /button >}}
+</div>
 
 ## Supported by the EGU
 

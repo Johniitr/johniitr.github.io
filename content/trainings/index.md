@@ -21,6 +21,8 @@ entries:
     links:
       - name: "Read the announcement"
         url: "/blog/snow-permafrost-winter-school-2027/"
+      - name: "Official page"
+        url: "https://eventi.unitn.it/it/snow-permafrost-interactions-winter-school-2027"
 
   - title: "Energy Balance Modelling of Permafrost Environments in the HKH"
     date: "2026-07-27"
